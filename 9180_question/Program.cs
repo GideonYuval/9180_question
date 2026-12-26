@@ -37,9 +37,6 @@ namespace _9180_question
             return lst;
         }
 
-        //O(n), where n is the length of the list
-        //the function accesses each node twice, each access is O(1), so O(2n)->O(n)
-
         //return true if:
         //1. Length of LL is even
         //2. all the numbers in first half of the list are less then all the numbers in the second half
